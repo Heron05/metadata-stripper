@@ -21,7 +21,7 @@ This tool lets you see what a photo is giving away, and remove it before you sha
 You need Python 3 installed.
 
 ```bash
-git clone https://github.com/<your-username>/MetadataStripper.git
+git clone https://github.com/Heron05/MetadataStripper.git
 cd MetadataStripper
 pip install -r requirements.txt
 ```
@@ -38,11 +38,11 @@ The tool asks for the image's file name, shows its metadata, and then asks if yo
 
 ```
 Enter the image's name with format: photo.jpg
-coordinates: 40.7484, -73.9857
-Device name: samsung
-Device model: SM-M315F
-software used: M315FXXS4CXB1
-last modified: 2026:12:16 20:21:05
+coordinates: 48.8584, 2.2945
+Device name: ExampleBrand
+Device model: Phone X
+software used: 1.0
+last modified: 2025:01:01 12:00:00
 
 strip this photo(y/n): y
 Enter name for new file with format: photo_clean.jpg
